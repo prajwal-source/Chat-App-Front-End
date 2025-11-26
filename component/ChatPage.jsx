@@ -21,7 +21,7 @@ const ChatPage = () => {
   } = useChatContext();
   // console.log(roomId);
   // console.log(currentUser);
-  // console.log(connected);
+  console.log(connected);
 
   const navigate = useNavigate();
   useEffect(() => {
